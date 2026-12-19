@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.nurkhabib201.pos",
+    "sha256_cert_fingerprints": ["66:CA:85:FD:67:AE:DB:EA:72:E9:47:CD:40:4B:19:59:3D:8F:C7:DC:F2:94:4F:D6:1F:8A:BB:29:6B:D7:AB:88"]
+  }
+}]
